@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Политика конфиденциальности — Эл Невталиев</title>
+<meta name="description" content="Политика конфиденциальности в отношении обработки персональных данных на сайте nevtaliev.ru" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #051015;
+    --bg-soft: #0a1a22;
+    --bg-card: #0d2029;
+    --text: #ffffff;
+    --text-muted: #a8b3ba;
+    --accent-blue: #0010ff;
+    --accent-blue-hover: #242dff;
+    --accent-orange: #ff5500;
+    --border: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.18);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .header {
+    background: rgba(5, 16, 21, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 18px 0;
+  }
+
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    color: var(--accent-orange);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+  }
+
+  .header-link {
+    color: var(--text);
+    text-decoration: none;
+    border: 2px solid var(--text);
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .header-link:hover {
+    background: var(--accent-blue-hover);
+    border-color: var(--accent-blue-hover);
+  }
+
+  .hero {
+    padding: 80px 24px 40px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero-eyebrow {
+    color: var(--accent-orange);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--text-muted);
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .hero-meta {
+    margin-top: 32px;
+    display: inline-flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  .hero-meta span strong { color: var(--text); }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px 40px;
+  }
+
+  .intro {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent-blue);
+    padding: 28px 32px;
+    border-radius: 8px;
+    margin-bottom: 48px;
+    font-size: 15px;
+    color: var(--text-muted);
+  }
+
+  .intro strong { color: var(--text); }
+
+  section.chapter { margin-bottom: 48px; }
+
+  h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+
+  h2 .num {
+    color: var(--accent-orange);
+    font-weight: 800;
+    font-size: 18px;
+    min-width: 32px;
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--accent-blue-hover);
+    margin: 22px 0 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+  }
+
+  p {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+
+  .clause {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .clause-num {
+    color: var(--accent-blue-hover);
+    font-weight: 600;
+    flex-shrink: 0;
+    min-width: 50px;
+  }
+
+  .clause-body {
+    flex: 1;
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+
+  .clause-body strong { color: var(--text); }
+
+  ul.bullets { list-style: none; margin: 10px 0 4px; padding: 0; }
+  ul.bullets li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+  ul.bullets li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 6px;
+    height: 6px;
+    background: var(--accent-orange);
+    border-radius: 50%;
+  }
+
+  a {
+    color: var(--accent-blue-hover);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: all 0.2s ease-in-out;
+    word-break: break-word;
+  }
+
+  a:hover {
+    color: var(--accent-orange);
+    border-bottom-color: var(--accent-orange);
+  }
+
+  .info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin: 18px 0;
+  }
+
+  .info-card .info-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent-orange);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .terms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  .term-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent-blue-hover);
+    border-radius: 8px;
+    padding: 20px 22px;
+  }
+
+  .term-card .term-name {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+
+  .term-card .term-desc {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .timeline {
+    margin: 18px 0;
+    padding-left: 24px;
+    border-left: 2px solid var(--border-strong);
+  }
+
+  .timeline-item {
+    position: relative;
+    padding-bottom: 18px;
+  }
+
+  .timeline-item:last-child { padding-bottom: 0; }
+
+  .timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -31px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent-orange);
+    box-shadow: 0 0 0 4px rgba(255, 85, 0, 0.15);
+  }
+
+  .timeline-item .ti-title {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .timeline-item .ti-period {
+    display: inline-block;
+    background: rgba(36, 45, 255, 0.15);
+    color: var(--accent-blue-hover);
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .timeline-item .ti-desc {
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+
+  .pillar {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-bottom: 16px;
+  }
+
+  .pillar .pillar-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .pillar .pillar-icon {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 85, 0, 0.12);
+    color: var(--accent-orange);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .rights-list { list-style: none; padding: 0; margin: 12px 0; }
+  .rights-list li {
+    background: var(--bg-soft);
+    border-left: 3px solid var(--accent-blue);
+    padding: 12px 18px;
+    margin-bottom: 8px;
+    border-radius: 0 6px 6px 0;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .rights-list li small {
+    display: block;
+    color: var(--text-muted);
+    font-weight: 400;
+    margin-top: 2px;
+    font-size: 12px;
+  }
+
+  .requisites {
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    padding: 36px;
+  }
+
+  .requisites .role {
+    color: var(--accent-orange);
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+
+  .requisites .name {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--text);
+  }
+
+  .req-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px 32px;
+  }
+
+  .req-row {
+    border-bottom: 1px dashed var(--border);
+    padding-bottom: 12px;
+  }
+
+  .req-label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .req-value {
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 500;
+    word-break: break-word;
+  }
+
+  .footer {
+    background: var(--bg-soft);
+    border-top: 1px solid var(--border);
+    padding: 40px 24px;
+    margin-top: 60px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+
+  .footer a { color: var(--accent-blue-hover); }
+
+  @media (max-width: 640px) {
+    .hero { padding: 50px 20px 30px; }
+    main { padding: 40px 20px; }
+    h2 { font-size: 19px; }
+    .clause { flex-direction: column; gap: 4px; }
+    .clause-num { min-width: 0; }
+    .requisites { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="https://www.nevtaliev.ru/" class="logo">ЭЛ НЕВТАЛИЕВ</a>
+    <a href="https://www.nevtaliev.ru/" class="header-link">На главную</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-eyebrow">Юридические документы</div>
+  <h1>Политика конфиденциальности</h1>
+  <p class="hero-sub">В отношении обработки персональных данных на сайте nevtaliev.ru</p>
+  <div class="hero-meta">
+    <span><strong>Город:</strong> Москва</span>
+    <span><strong>Дата:</strong> 6 мая 2026 г.</span>
+    <span><strong>Редакция:</strong> действующая</span>
+  </div>
+</section>
+
+<main>
+
+  <div class="intro">
+    <p>Настоящая Политика определяет порядок обработки персональных данных и меры по обеспечению их защиты, применяемые <strong>ИП Невталиевым Эльмаддином Аршад оглы</strong>. Документ разработан в соответствии с ФЗ-152 «О персональных данных» и иными нормативными актами РФ. Используя сайт, вы подтверждаете, что ознакомлены с условиями этой Политики.</p>
+  </div>
+
+  <section class="chapter">
+    <h2><span class="num">1</span> Общие положения</h2>
+    <div class="clause"><span class="clause-num">1.1.</span><div class="clause-body">Настоящая Политика конфиденциальности (далее — Политика) определяет порядок обработки персональных данных и меры по обеспечению их защиты, применяемые Индивидуальным предпринимателем Невталиевым Эльмаддином Аршад оглы (далее — Оператор).</div></div>
+
+    <div class="clause"><span class="clause-num">1.2.</span><div class="clause-body"><strong>Реквизиты Оператора:</strong>
+      <ul class="bullets">
+        <li>ФИО: Невталиев Эльмаддин Аршад оглы</li>
+        <li>ИНН: 744722973184</li>
+        <li>ОГРНИП: 318745600199749</li>
+        <li>Адрес: Республика Калмыкия, Городовиковский район, с. Виноградное, ул. Интернациональная, дом 36</li>
+        <li>Email: <a href="mailto:eanevtal@gmail.com">eanevtal@gmail.com</a></li>
+        <li>Телефон: <a href="tel:+79825554499">+7 (982) 555-44-99</a></li>
+      </ul>
+    </div></div>
+
+    <div class="clause"><span class="clause-num">1.3.</span><div class="clause-body">Оператор уведомил Роскомнадзор № <strong>34-25-038363 от 27.06.2025</strong>.</div></div>
+
+    <div class="clause"><span class="clause-num">1.4.</span><div class="clause-body">Настоящая Политика применяется к обработке персональных данных, осуществляемых Оператором на сайте:
+      <ul class="bullets">
+        <li><a href="https://www.nevtaliev.ru/">nevtaliev.ru</a> (образовательные и консультационные услуги).</li>
+      </ul>
+    </div></div>
+
+    <div class="clause"><span class="clause-num">1.5.</span><div class="clause-body"><strong>Политика разработана в соответствии с:</strong>
+      <ul class="bullets">
+        <li>Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных»;</li>
+        <li>Постановлением Правительства РФ от 01.11.2012 № 1119;</li>
+        <li>Иными нормативными правовыми актами РФ.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">2</span> Основные понятия</h2>
+
+    <div class="terms-grid">
+      <div class="term-card">
+        <div class="term-name">Персональные данные</div>
+        <div class="term-desc">Любая информация, относящаяся к прямо или косвенно определённому или определяемому физическому лицу (субъекту персональных данных).</div>
+      </div>
+      <div class="term-card">
+        <div class="term-name">Обработка ПДн</div>
+        <div class="term-desc">Любое действие или совокупность действий с персональными данными: сбор, запись, систематизация, накопление, хранение, уточнение, извлечение, использование, передача, обезличивание, блокирование, удаление, уничтожение.</div>
+      </div>
+      <div class="term-card">
+        <div class="term-name">Файлы cookie</div>
+        <div class="term-desc">Небольшие текстовые файлы, которые сохраняются на устройстве пользователя при посещении сайта и позволяют сайту запоминать информацию о пользователе.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">3</span> Цели обработки персональных данных</h2>
+
+    <h3>3.1.1. Для сайта nevtaliev.ru</h3>
+    <ul class="bullets">
+      <li>Обработка заявок на обучение, консультации и наставничество;</li>
+      <li>Запись на туры, мероприятия и образовательные программы;</li>
+      <li>Предоставление доступа к материалам и платформе обучения;</li>
+      <li>Информирование о новых услугах, событиях и специальных предложениях;</li>
+      <li>Заключение и исполнение договоров на оказание услуг;</li>
+      <li>Направление информационных рассылок (при наличии согласия).</li>
+    </ul>
+
+    <h3>3.1.2. Общие цели</h3>
+    <ul class="bullets">
+      <li>Улучшение качества обслуживания и пользовательского опыта;</li>
+      <li>Аналитика и статистика посещаемости сайта;</li>
+      <li>Исполнение требований законодательства РФ (налоговый, бухгалтерский учёт).</li>
+    </ul>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">4</span> Категории обрабатываемых данных</h2>
+
+    <h3>4.1.1. Предоставляемые пользователем</h3>
+    <ul class="bullets">
+      <li>Фамилия, имя, отчество;</li>
+      <li>Адрес электронной почты;</li>
+      <li>Номер телефона;</li>
+      <li>Город и страна проживания;</li>
+      <li>Ссылки на социальные сети и мессенджеры;</li>
+      <li>Информация о профессиональной деятельности и целях обучения;</li>
+      <li>Паспортные данные (при заключении договоров с юрлицами);</li>
+      <li>Реквизиты для оплаты и выставления счёта.</li>
+    </ul>
+
+    <h3>4.1.2. Автоматически собираемые</h3>
+    <ul class="bullets">
+      <li>IP-адрес;</li>
+      <li>Информация о браузере, устройстве и операционной системе;</li>
+      <li>Файлы cookie и аналогичные технологии;</li>
+      <li>Данные о посещении сайта (Яндекс.Метрика, Google Analytics);</li>
+      <li>Реферер (адрес предыдущей страницы);</li>
+      <li>Время и дата посещения.</li>
+    </ul>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">5</span> Правовые основания обработки</h2>
+    <p>Правовыми основаниями обработки персональных данных являются:</p>
+    <ul class="bullets">
+      <li>Согласие субъекта персональных данных (ст. 6, 9 152-ФЗ);</li>
+      <li>Заключение и исполнение договора на оказание услуг (ст. 6 152-ФЗ);</li>
+      <li>Исполнение требований законодательства РФ (налогового, бухгалтерского учёта);</li>
+      <li>Законные интересы Оператора (ст. 6 152-ФЗ) — улучшение сервиса, аналитика.</li>
+    </ul>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">6</span> Сроки обработки и хранения данных</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="ti-title">Заявки на обучение / консультации</div>
+        <span class="ti-period">до решения + 3 года</span>
+        <div class="ti-desc">До принятия решения о сотрудничестве и в течение 3 лет после.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="ti-title">Действующие клиенты</div>
+        <span class="ti-period">весь период + 5 лет</span>
+        <div class="ti-desc">В течение всего периода оказания услуг и 5 лет после завершения (по ГК РФ).</div>
+      </div>
+      <div class="timeline-item">
+        <div class="ti-title">Информационные рассылки</div>
+        <span class="ti-period">до отзыва согласия</span>
+        <div class="ti-desc">Хранение продолжается до момента отзыва согласия субъектом.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="ti-title">Аналитика и метрика</div>
+        <span class="ti-period">не более 13 месяцев</span>
+        <div class="ti-desc">Согласно требованиям Яндекс.Метрики.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="ti-title">Бухгалтерский и налоговый учёт</div>
+        <span class="ti-period">5 лет</span>
+        <div class="ti-desc">В соответствии с требованиями Налогового кодекса РФ.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="ti-title">При отзыве согласия</div>
+        <span class="ti-period">30 дней на удаление</span>
+        <div class="ti-desc">Удаление данных в течение 30 дней, если нет иных законных оснований для хранения.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">7</span> Порядок и условия обработки</h2>
+    <div class="clause"><span class="clause-num">7.1.</span><div class="clause-body"><strong>Обработка персональных данных осуществляется:</strong>
+      <ul class="bullets">
+        <li>С использованием средств автоматизации (сайт, CRM, почта);</li>
+        <li>Без использования средств автоматизации (бумажные носители при необходимости);</li>
+        <li>В смешанном режиме.</li>
+      </ul>
+    </div></div>
+    <div class="clause"><span class="clause-num">7.2.</span><div class="clause-body">Оператор обеспечивает конфиденциальность персональных данных и принимает все необходимые меры для защиты данных от несанкционированного доступа, изменения, блокирования, копирования, распространения.</div></div>
+    <div class="clause"><span class="clause-num">7.3.</span><div class="clause-body">Оператор вправе поручить обработку персональных данных третьим лицам (хостинг-провайдеры, платёжные системы, сервисы рассылок, платформа обучения) на основании договора, заключённого с такими лицами, при условии соблюдения ими требований 152-ФЗ.</div></div>
+    <div class="clause"><span class="clause-num">7.4.</span><div class="clause-body"><strong>Трансграничная передача персональных данных не осуществляется.</strong> Все данные обрабатываются на территории Российской Федерации.</div></div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">8</span> Меры защиты данных</h2>
+
+    <div class="pillar">
+      <div class="pillar-title"><span class="pillar-icon">О</span> Организационные меры</div>
+      <ul class="bullets">
+        <li>Назначение ответственного за организацию обработки ПДн;</li>
+        <li>Разработка локальных актов по вопросам обработки ПДн;</li>
+        <li>Ознакомление с требованиями 152-ФЗ лиц, допущенных к обработке;</li>
+        <li>Разграничение прав доступа к информационным системам.</li>
+      </ul>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-title"><span class="pillar-icon">Т</span> Технические меры</div>
+      <ul class="bullets">
+        <li>Парольная защита систем и баз данных;</li>
+        <li>Использование антивирусного программного обеспечения;</li>
+        <li>Регулярное резервное копирование данных;</li>
+        <li>Шифрование данных при передаче (SSL/TLS);</li>
+        <li>Средства обнаружения и предотвращения вторжений;</li>
+        <li>Контроль и учёт машинных носителей информации.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">9</span> Права субъекта персональных данных</h2>
+
+    <p><strong>Субъект персональных данных имеет право:</strong></p>
+    <ul class="rights-list">
+      <li>Доступ к своим персональным данным <small>ст. 14 152-ФЗ</small></li>
+      <li>Уточнение, блокирование или уничтожение данных <small>если они неполные, устаревшие, недостоверные или обрабатываются незаконно</small></li>
+      <li>Отзыв согласия на обработку данных <small>ст. 9 152-ФЗ</small></li>
+      <li>Защита прав и законных интересов <small>в том числе на возмещение убытков</small></li>
+      <li>Обжалование действий Оператора <small>в уполномоченный орган — Роскомнадзор</small></li>
+    </ul>
+
+    <div class="clause"><span class="clause-num">9.2.</span><div class="clause-body"><strong>Для реализации прав субъект может направить запрос:</strong>
+      <ul class="bullets">
+        <li>По email: <a href="mailto:eanevtal@gmail.com">eanevtal@gmail.com</a>;</li>
+        <li>По почте: Республика Калмыкия, Городовиковский район, с. Виноградное, ул. Интернациональная, дом 36.</li>
+      </ul>
+    </div></div>
+
+    <div class="clause"><span class="clause-num">9.3.</span><div class="clause-body">Оператор рассматривает запросы в течение <strong>30 дней</strong> с даты поступления и направляет мотивированный ответ.</div></div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">10</span> Использование файлов cookie</h2>
+    <div class="clause"><span class="clause-num">10.1.</span><div class="clause-body"><strong>Сайт использует файлы cookie для:</strong>
+      <ul class="bullets">
+        <li>Авторизации пользователей в личном кабинете;</li>
+        <li>Запоминания предпочтений и настроек;</li>
+        <li>Анализа посещаемости и поведения на сайте (Яндекс.Метрика);</li>
+        <li>Улучшения работы сайта и персонализации контента.</li>
+      </ul>
+    </div></div>
+    <div class="clause"><span class="clause-num">10.2.</span><div class="clause-body">Пользователь может отключить сохранение cookie в настройках браузера.</div></div>
+    <div class="clause"><span class="clause-num">10.3.</span><div class="clause-body">Подробнее: <a href="https://www.nevtaliev.ru/cookie-policy">Политика использования cookie</a>.</div></div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">11</span> Заключительные положения</h2>
+    <div class="clause"><span class="clause-num">11.1.</span><div class="clause-body">Настоящая Политика вступает в силу с момента её размещения на сайте и действует бессрочно до момента отзыва или изменения Оператором.</div></div>
+    <div class="clause"><span class="clause-num">11.2.</span><div class="clause-body">Оператор оставляет за собой право вносить изменения в Политику. Новая редакция размещается на сайте не менее чем за 10 дней до вступления в силу.</div></div>
+    <div class="clause"><span class="clause-num">11.3.</span><div class="clause-body">Актуальная версия Политики всегда доступна по адресу: <a href="https://www.nevtaliev.ru/policy">https://www.nevtaliev.ru/policy</a>.</div></div>
+    <div class="clause"><span class="clause-num">11.4.</span><div class="clause-body">По всем вопросам, связанным с обработкой персональных данных, обращайтесь: <a href="mailto:eanevtal@gmail.com">eanevtal@gmail.com</a>.</div></div>
+  </section>
+
+  <section class="chapter">
+    <h2><span class="num">12</span> Реквизиты оператора</h2>
+    <div class="requisites">
+      <div class="role">Индивидуальный предприниматель</div>
+      <div class="name">Невталиев Эльмаддин Аршад оглы</div>
+
+      <div class="req-grid">
+        <div class="req-row">
+          <span class="req-label">ИНН</span>
+          <div class="req-value">744722973184</div>
+        </div>
+        <div class="req-row">
+          <span class="req-label">ОГРНИП</span>
+          <div class="req-value">318745600199749</div>
+        </div>
+        <div class="req-row">
+          <span class="req-label">Email</span>
+          <div class="req-value"><a href="mailto:eanevtal@gmail.com">eanevtal@gmail.com</a></div>
+        </div>
+        <div class="req-row">
+          <span class="req-label">Телефон</span>
+          <div class="req-value"><a href="tel:+79825554499">+7 (982) 555-44-99</a></div>
+        </div>
+        <div class="req-row" style="grid-column: 1 / -1;">
+          <span class="req-label">Адрес</span>
+          <div class="req-value">Республика Калмыкия, Городовиковский район, с. Виноградное, ул. Интернациональная, дом 36</div>
+        </div>
+        <div class="req-row" style="grid-column: 1 / -1;">
+          <span class="req-label">Уведомление в Роскомнадзор</span>
+          <div class="req-value">№ 34-25-038363 от 27.06.2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 ИП Невталиев Э.А.о. · <a href="https://www.nevtaliev.ru/">nevtaliev.ru</a> · <a href="https://www.nevtaliev.ru/cookie-policy">Cookie</a> · <a href="https://www.nevtaliev.ru/offer">Публичная оферта</a></p>
+</footer>
+
+</body>
+</html>
